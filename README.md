@@ -42,12 +42,4 @@ A full-stack AI assistant application with real-time chat, reminders, alarms, an
 - `POST /api/alarm` - Set alarm
 - `WebSocket /ws/chat/{device_id}` - Real-time chat
 
-## Configuration
 
-- OpenClaw Gateway: `127.0.0.1:18789`
-- Server Port: `8080`
-- Firebase: Service account key required for push notifications
-
-## Author
-
-Made by kartikey • kartikey.site
